@@ -1,0 +1,7 @@
+driver,gap_pp,verdict,p_value
+Germany vs France/Spain,16.12,Validated,0.0000000000000000000000000000000000000000000000000000000000000000038
+Inactive vs active,12.58,Validated,0.00000000000000000000000000000000000000000000000000000060
+Female vs male,8.62,Validated,0.000000000000000000000000017
+Has balance vs none,10.26,Confounded by geography,
+Tenure (max-min spread),5.78,No detectable effect,
+Has credit card vs none,0.63,No detectable effect,0.475

@@ -1,6 +1,13 @@
 # Data — not committed (Kaggle licence unclear; see data/README.md for the source)
 data/*.csv
 
+# The dashboard export is the same source data reshaped to customer level, so
+# it falls under the same licence caveat. Regenerate it with:
+#   psql churn -f sql/11_dashboard_export.sql
+# The small aggregated exports (hypothesis tests, cluster profiles, driver
+# summary) ARE committed — they are derived results, not the source dataset.
+exports/dashboard_customers.csv
+
 # Python
 venv/
 __pycache__/
