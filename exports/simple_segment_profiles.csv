@@ -1,0 +1,11 @@
+simple_segment,customers,churn
+51-60 / inactive,336,85.71
+60+ / inactive,89,82.02
+41-50 / inactive,1226,41.6
+51-60 / active,461,34.71
+41-50 / active,1094,25.41
+31-40 / inactive,2236,14.94
+60+ / active,375,11.2
+18-30 / inactive,962,10.08
+31-40 / active,2215,9.21
+18-30 / active,1006,5.07
