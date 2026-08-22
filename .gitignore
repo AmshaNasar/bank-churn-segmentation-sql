@@ -1,0 +1,14 @@
+# Data — not committed (Kaggle licence unclear; see data/README.md for the source)
+data/*.csv
+
+# Python
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Secrets — never commit connection strings
+.env
+
+# macOS
+.DS_Store

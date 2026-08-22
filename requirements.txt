@@ -1,0 +1,21 @@
+# Database connection
+sqlalchemy
+psycopg2-binary
+
+# Analysis
+pandas
+numpy
+
+# Statistics
+scipy
+statsmodels
+
+# Segmentation
+scikit-learn
+
+# Charts
+matplotlib
+seaborn
+
+# Notebook
+jupyter
