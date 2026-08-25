@@ -14,6 +14,11 @@ targeted retention programme.
 base, but **42.3% of all deposit balances lost to churn**.
 → [Full memo](reports/recommendation_memo.md)
 
+📊 **[Interactive dashboard (Looker Studio)](https://datastudio.google.com/reporting/80a373b8-9d7d-4aa0-bd26-4c42f9a203ab)**
+— cross-filter by market, age band and engagement status. Built on
+customer-level rows rather than pre-aggregated summaries, so every filter
+genuinely recomputes rather than hiding rows.
+
 ---
 
 ## The questions
